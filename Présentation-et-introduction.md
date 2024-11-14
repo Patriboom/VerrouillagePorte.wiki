@@ -1,8 +1,9 @@
-# Bienvenue!
+# Présentation
 
-Dans ce tutoriel, je compte vous montrer comment j'ai imprimé, assemblé et programmé la fermeture et l'ouverture d'une verrou ordinaire qu'on trouve en quincaillerie.
+Ce projet a été réalisé avec les composants électroniques que j'avais sous la main.  Bien sûr, il pourrait être meilleur, plus beau ou plus performant, mais ce sont les composants dans je disposais qui ont été assemblés et réunis afin de réaliser une opération utile à la sécurisation de ma résidence.
 
-Oui, vous pouvez acheter des produits tout faits, mais vous n'aurez pas la satisfaction de la réalisation personnelle, satisfaction qui me pousse aujourd'hui à vous partager mes fichiers et informations.
+# Fonctionnement
+Ce système est basé sur un Raspberry Pi Pico qui gère l'activation d'un moteur par la lecture d'une carte magnétique.
+Le système est appelé à géré aussi la d'un code d'accès introduit à l'aide d'un clavier à membrane.
+Le système électronique meut la barre d'un verrou en acier, barre d'environ 1cm de diamètre.
 
-Voici la pièce centrale du système: le support avec son moteur et ses pièces mobiles.
-![Verrou installé](https://github.com/Patriboom/VerrouillagePorte/blob/main/images/Motorisation_Barrure_v2.jpg) "Vue d`une installation fonctionnelle")
