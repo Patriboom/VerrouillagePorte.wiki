@@ -2,6 +2,12 @@
 
 Ce projet a été réalisé avec les composants électroniques que j'avais sous la main.  Bien sûr, il pourrait être meilleur, plus beau ou plus performant, mais ce sont les composants dans je disposais qui ont été assemblés et réunis afin de réaliser une opération utile à la sécurisation de ma résidence.
 
+Sans surprise, la sécurité étant ce qui est visé lors de l'ajout d'un verrou, la sécurité doit aussi être visée lors de sa motorisation.  L'image ci-bas montre les composants AVANT la finition esthétique de la porte, ceux-ci étant installés dans la structure même de la porte.
+<br clear="all">
+
+<img src="https://github.com/Patriboom/VerrouillagePorte/blob/main/images/EnsemblePorte_Details.jpg" alt="Avant finition de la porte" width="300" />
+<br clear="all">
+
 # Fonctionnement
 Ce système est basé sur un Raspberry Pi Pico qui gère l'activation d'un moteur par la lecture d'une carte magnétique.
 
