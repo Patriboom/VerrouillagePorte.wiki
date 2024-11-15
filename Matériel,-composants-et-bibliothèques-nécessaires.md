@@ -9,9 +9,9 @@
 * Deux interrupteurs
 * Module de pilote de moteur pas à pas ULN2003
 * Module RF5 RC522  (lecteur de cartes magnétiques)
-* Moteur pas à pas 5 Volts, qui puisse être géré par la puce ULN2003
-* Raspberry PI Pico (ou un autre micro-contrôleur .... avec les ajustements s'en suivant)
-* (option clavier à membrane) .. et oui ! ... le clavier à membrane
+* Moteur pas à pas 28BVJ-48 (5 Volts)
+* Raspberry PI Pico
+* (option clavier à membrane) .. et oui ! ... le clavier à membrane 
 
 # Impression 3d
 * Imprimer les quatre composantes du support en PLA
