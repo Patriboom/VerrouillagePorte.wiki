@@ -17,6 +17,7 @@ Ce système est basé sur un Raspberry Pi Pico qui gère l'activation d'un moteu
 
 <img src="https://www.fatalerrors.org/images/blog/1c6c31c44eaa0ae484c33991acc1eb0c.jpg" height="300" alt="Image d'internet: moteur à pas" />
 <br clear="all">
+<br clear="all">
 Le système est appelé à gérer aussi la vérification d'un code d'accès introduit à l'aide d'un clavier à membrane.
 <br clear="all"><br />
 <img src="https://boutique.semageek.com/1307-thickbox_default/clavier-membrane-souple-3x4.jpg" width="300" alt="Image d'internet: Clavier à membrane" />
