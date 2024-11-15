@@ -5,17 +5,20 @@
 
 # Électronique
 * Carte perforée aux dimensions appropriées ( au moins 10 par 24 trous espacés de 2.54 mm)
+* DEL trois couleurs (RVB)
 * Deux interrupteurs
 * Module de pilote de moteur pas à pas ULN2003
-* Module RF5 RC522
+* Module RF5 RC522  (lecteur de cartes magnétiques)
 * Moteur pas à pas 5 Volts, qui puisse être géré par la puce ULN2003
 * Raspberry PI Pico (ou un autre micro-contrôleur .... avec les ajustements s'en suivant)
+* (option clavier à membrane) .. et oui ! ... le clavier à membrane
 
 # Impression 3d
-* Une base (structure)
-* Une vis sans fin (boulon)
-* Un curseur
-* Un butoir
+* Imprimer les quatre composantes du support en PLA
+    * Une base (structure)
+    * Une vis sans fin (boulon)
+    * Un curseur
+    * Un butoir
 * option: boîtier pour clavier en trois sections
     * Boîtier
     * Dessus
